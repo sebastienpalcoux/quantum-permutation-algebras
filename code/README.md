@@ -1,12 +1,14 @@
 # Computations for Permutation algebras in fusion categories and weak group-theoreticity
 
-These five programs and their complete logs are unchanged from version 17,
-when all five were run in full (1 December 2026). Version 18 added independent
-targeted checks in ../audit/. Version 20 reran the subgroup and divisibility
-programs, reproducing their retained logs exactly, and reran both original
-audits with identical output. It adds an independent exact block-degree
-checker for the twist and bicrossed-product examples. Versions 18--20 do
-not claim a new full nonlinear elimination run.
+The five programs and original reference logs are unchanged from version 17.
+Version 21 reran all five programs and all three supplementary audits from
+scratch with Python 3.12.14, NumPy 2.3.5 and SciPy 1.17.0. The fresh complete
+outputs and a source/output hash and comparison record are in
+[../audit/round21/](../audit/round21/). The exact subgroup, divisibility and
+audit outputs match the retained results; the numerical example logs agree
+after removal of printed elapsed times. No numerical values were normalized.
+The comparison record details these comparisons.
+
 Run the reproduction programs sequentially with Python 3. The numerical
 programs require NumPy; the degree-eight calculation also requires SciPy.
 
@@ -20,15 +22,22 @@ programs require NumPy; the degree-eight calculation also requires SciPy.
 
 ## Commands
 
+From the repository or extracted manuscript root, preserve the reference
+logs by writing fresh output in a separate directory:
+
 ~~~bash
-python3 fiber_functors.py
-python3 divisibility.py
-python3 rank_matrices.py
-python3 adjoint_subcategory.py
-python3 degree8_n7.py > degree8_n7.out
+mkdir -p reproduction
+cd reproduction
+python3 -B ../code/fiber_functors.py
+python3 -B ../code/divisibility.py
+python3 -B ../code/rank_matrices.py
+python3 -B ../code/adjoint_subcategory.py
+python3 -B ../code/degree8_n7.py > degree8_n7.out 2>&1
+cd ..
 ~~~
 
-The first four programs write their named .log files. The last calculation
+The first four programs write their named .log files in the working directory.
+The last calculation
 can take tens of minutes and needs no input data, cached matrices, or network.
 
 ## Subgroup completeness
@@ -50,13 +59,17 @@ linear-span closure, not nonnegative integral fusion coefficients.
 The intertwiner calculation in adjoint_subcategory.py also uses
 numerical ranks. Neither is an exact certificate.
 
+The example programs label the dihedral group of order `2k` as `Dk`; the
+manuscript labels the same group as `D_{2k}`. Thus the program labels `D4`,
+`D5`, and `D6` mean the groups denoted `D8`, `D10`, and `D12` in the paper.
+
 The manuscript uses the reversed tensor category Rep(H^cop); reversal
 preserves the adjoint and point-generated fusion subcategories computed
 by adjoint_subcategory.py.
 
 ## Degree eight at seven points
 
-The retained complete version-17 run verifies sector dimensions (13, 10, 12, 10),
+The original and fresh version-21 full runs agree on sector dimensions (13, 10, 12, 10),
 the chain 45 -> 25 -> 13 -> 0, cubic gap 67 after all 128 final triple
 configurations, and quartic rank 1,820 on 1,820 columns.
 The method adapts Claude and Teo's published tyson.py. Their degree-at-most-seven

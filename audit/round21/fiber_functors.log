@@ -1,0 +1,60 @@
+Exhaustive transitive subgroup classes of S5
+  subgroup lattice size: 156
+  C5: order 5, conjugacy class size 6
+  D10: order 10, conjugacy class size 6
+  C5:C4: order 20, conjugacy class size 6
+  A5: order 60, conjugacy class size 1
+  S5: order 120, conjugacy class size 1
+  complete: 5 conjugacy classes
+
+P = S4, L = Z4: Rep(E_4)
+  subgroups of P: 30, of orders [1, 2, 3, 4, 6, 8, 12, 24]
+  M of order 6, orbits [3, 1], class of size 4, L n M of order 1: 1 fiber functor(s)
+  admissible classes: 1, fiber functors: at most 1
+
+P = S4, L = S3: Rep(S_4), in its realization as Rep of the dual of E_4
+  subgroups of P: 30, of orders [1, 2, 3, 4, 6, 8, 12, 24]
+  M of order 4, orbits [4], class of size 1, L n M of order 1: 2 fiber functor(s)
+  M of order 4, orbits [4], class of size 3, L n M of order 1: 1 fiber functor(s)
+  admissible classes: 2, fiber functors: at most 3
+
+P = A5, L = A4: reversed entry of (A5,A4)
+  subgroups of P: 59, of orders [1, 2, 3, 4, 5, 6, 10, 12, 60]
+  M of order 5, orbits [5], class of size 6, L n M of order 1: 1 fiber functor(s)
+  admissible classes: 1, fiber functors: at most 1
+
+P = S5, L = S4: reversed entry of (S5,S4)
+  subgroups of P: 156, of orders [1, 2, 3, 4, 5, 6, 8, 10, 12, 20, 24, 60, 120]
+  M of order 5, orbits [5], class of size 6, L n M of order 1: 1 fiber functor(s)
+  admissible classes: 1, fiber functors: at most 1
+
+Twists of the transitive groups of degree 5 (L = P, so L n M = M must be a Klein group, or M = 1)
+
+P = C5
+  subgroups of P: 2, of orders [1, 5]
+  M of order 1, orbits [1, 1, 1, 1, 1], class of size 1, L n M of order 1: 1 fiber functor(s)
+  admissible classes: 1, fiber functors: at most 1
+
+P = D10
+  subgroups of P: 8, of orders [1, 2, 5, 10]
+  M of order 1, orbits [1, 1, 1, 1, 1], class of size 1, L n M of order 1: 1 fiber functor(s)
+  admissible classes: 1, fiber functors: at most 1
+
+P = C5:C4
+  subgroups of P: 14, of orders [1, 2, 4, 5, 10, 20]
+  M of order 1, orbits [1, 1, 1, 1, 1], class of size 1, L n M of order 1: 1 fiber functor(s)
+  admissible classes: 1, fiber functors: at most 1
+
+P = A5
+  subgroups of P: 59, of orders [1, 2, 3, 4, 5, 6, 10, 12, 60]
+  M of order 1, orbits [1, 1, 1, 1, 1], class of size 1, L n M of order 1: 1 fiber functor(s)
+  M of order 4, orbits [4, 1], class of size 5, L n M of order 4, Klein with orbits [4, 1]: 1 fiber functor(s)
+  admissible classes: 2, fiber functors: at most 2
+
+P = S5
+  subgroups of P: 156, of orders [1, 2, 3, 4, 5, 6, 8, 10, 12, 20, 24, 60, 120]
+  M of order 1, orbits [1, 1, 1, 1, 1], class of size 1, L n M of order 1: 1 fiber functor(s)
+  M of order 4, orbits [2, 2, 1], class of size 15, L n M of order 4, Klein with orbits [2, 2, 1]: 1 fiber functor(s)
+  M of order 4, orbits [4, 1], class of size 5, L n M of order 4, Klein with orbits [4, 1]: 1 fiber functor(s)
+  admissible classes: 3, fiber functors: at most 3
+

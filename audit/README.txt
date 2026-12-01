@@ -1,4 +1,4 @@
-INDEPENDENT CHECKS ACCOMPANYING VERSION 20
+INDEPENDENT CHECKS AND VERSION-21 REPRODUCTION
 
 Run from the extracted manuscript directory or the repository root:
 
@@ -9,9 +9,10 @@ Run from the extracted manuscript directory or the repository root:
 The input paths are resolved relative to each script, so the commands also
 work from another directory when given the appropriate script paths.
 None of these scripts modifies the manuscript or any program in ../code.
-The first two scripts were introduced in version 18 and rerun successfully
-for version 20; their fresh output agrees byte-for-byte with the retained
-logs. The third script and its complete log are new in version 20.
+The first two scripts were introduced in version 18; the third was added
+in version 20. Version 21 reran all three and all five original programs.
+Fresh complete logs and a comparison record are in round21/. The original
+scripts and reference logs remain unchanged.
 
 REQUIREMENTS
 
@@ -50,7 +51,8 @@ These are targeted supplementary checks. They do not rerun the full
 degree-eight nonlinear elimination, reproduce the final quartic rank, or
 prove or rerun the cited half-turn theorem. The even-sector restriction
 still uses that theorem. The complete original elimination and its retained
-output remain in ../code/degree8_n7.py and ../code/degree8_n7.out.
+output remain in ../code/degree8_n7.py and ../code/degree8_n7.out. The separate
+full version-21 rerun is recorded in round21/degree8_n7.out.
 The sampled contraction checks do not exhaust every diagram used there.
 
 EXACT EXAMPLE BLOCK DEGREES (VERSION 20)

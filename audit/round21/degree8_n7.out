@@ -1,0 +1,61 @@
+Degree-eight calculation: n = 7 ; p = 1048433
+Method: Claude and Teo, Theorem 9.9 and Proposition 9.12; adapted tyson.py
+Half-turn theorem used by reference; its proof is not rerun.
+Python 3.12.14 NumPy 2.3.5 SciPy 1.17.0
+Crossing partitions: 2710 ; all partitions: 4140
+Unnormalized linear-kernel sector dimensions: [14, 5, 10, 5, 12, 5, 10, 5]
+Independent all-leg deletion and adjacent-merge checks: PASS
+Normalization orbit length: 8 ; L(r) = 8
+Normalized linear-kernel sector dimensions: [13, 5, 10, 5, 12, 5, 10, 5]
+After half-turn: sectors (0,2,4,6) = (13, 10, 12, 10) ; total = 45
+
+STEP 1 : 45 coordinates; rotation period 4
+Quadratic ranks by character: {0: 84, 2: 80, 4: 92, 6: 80}
+Degree-three gaps after quadratic multiples: {0: 424, 2: 416, 4: 408, 6: 416}
+Coordinates eliminated: 20 ; sectors: [2, 6] ; by quadratic multiples
+
+STEP 2 : 25 coordinates; rotation period 2
+Quadratic ranks by character: {0: 44, 4: 40}
+Degree-three gaps after quadratic multiples: {0: 417, 4: 408}
+Triple configurations available: 512
+Triple configurations used: 8 ; cubic gaps: {0: 368, 4: 359} ; cubes in ideal: 0
+Triple configurations used: 16 ; cubic gaps: {0: 298, 4: 289} ; cubes in ideal: 0
+Triple configurations used: 24 ; cubic gaps: {0: 263, 4: 254} ; cubes in ideal: 0
+Triple configurations used: 32 ; cubic gaps: {0: 206, 4: 197} ; cubes in ideal: 0
+Triple configurations used: 40 ; cubic gaps: {0: 147, 4: 136} ; cubes in ideal: 0
+Triple configurations used: 48 ; cubic gaps: {0: 117, 4: 106} ; cubes in ideal: 0
+Triple configurations used: 56 ; cubic gaps: {0: 81, 4: 61} ; cubes in ideal: 0
+Triple configurations used: 64 ; cubic gaps: {0: 81, 4: 19} ; cubes in ideal: 0
+Triple configurations used: 72 ; cubic gaps: {0: 81, 4: 10} ; cubes in ideal: 0
+Triple configurations used: 80 ; cubic gaps: {0: 81, 4: 0} ; cubes in ideal: 12
+Triple stage: 80 of 512 configurations; gaps {0: 81, 4: 0}
+Coordinates eliminated: 12 ; sectors: [4] ; by triple contractions
+
+STEP 3 : 13 coordinates; rotation period 1
+Quadratic ranks by character: {0: 18}
+Degree-three gaps after quadratic multiples: {0: 221}
+Triple configurations available: 128
+Triple configurations used: 8 ; cubic gaps: {0: 176} ; cubes in ideal: 0
+Triple configurations used: 16 ; cubic gaps: {0: 143} ; cubes in ideal: 0
+Triple configurations used: 24 ; cubic gaps: {0: 143} ; cubes in ideal: 0
+Triple configurations used: 32 ; cubic gaps: {0: 129} ; cubes in ideal: 0
+Triple configurations used: 40 ; cubic gaps: {0: 111} ; cubes in ideal: 0
+Triple configurations used: 48 ; cubic gaps: {0: 93} ; cubes in ideal: 0
+Triple configurations used: 56 ; cubic gaps: {0: 79} ; cubes in ideal: 0
+Triple configurations used: 64 ; cubic gaps: {0: 75} ; cubes in ideal: 0
+Triple configurations used: 72 ; cubic gaps: {0: 75} ; cubes in ideal: 0
+Triple configurations used: 80 ; cubic gaps: {0: 67} ; cubes in ideal: 0
+Triple configurations used: 88 ; cubic gaps: {0: 67} ; cubes in ideal: 0
+Triple configurations used: 96 ; cubic gaps: {0: 67} ; cubes in ideal: 0
+Triple configurations used: 104 ; cubic gaps: {0: 67} ; cubes in ideal: 0
+Triple configurations used: 112 ; cubic gaps: {0: 67} ; cubes in ideal: 0
+Triple configurations used: 120 ; cubic gaps: {0: 67} ; cubes in ideal: 0
+Triple configurations used: 128 ; cubic gaps: {0: 67} ; cubes in ideal: 0
+Triple stage: 128 of 128 configurations; gaps {0: 67}
+Quartic Macaulay rank: 1820 of 1820 ; gaps: {0: 0}
+Coordinates eliminated: 13 ; sectors: [0] ; by quartic full rank
+
+VERIFIED CHAIN: 45 -> 25 -> 13 -> 0
+The entire special-fibre homogeneous projective zero locus is empty over the algebraic closure.
+No individual modular ideal membership is asserted to lift to characteristic zero.
+Elapsed seconds: 2289.02

@@ -1,13 +1,23 @@
 DEGREE-EIGHT CHECK AT n = 7
 
-Run from this directory:
+Run from the repository or extracted manuscript root, preserving the
+reference log by writing fresh output to a separate directory:
 
-    python3 degree8_n7.py > degree8_n7.out
+    mkdir -p reproduction
+    cd reproduction
+    python3 -B ../code/degree8_n7.py > degree8_n7.out 2>&1
+    cd ..
 
 Requirements: Python 3, NumPy and SciPy. The recorded run used Python 3.12.14,
 NumPy 2.3.5 and SciPy 1.17.0. No input files, cached matrices or internet
 access are required. The script reconstructs every partition, linear map,
 contraction polynomial and Macaulay row it uses.
+
+Version 21 repeated the full calculation from scratch. The fresh complete
+output is ../audit/round21/degree8_n7.out; reproduction_summary.json in that
+directory records the source/output hashes, runtime and comparison with the
+original log. Both runs give 45 -> 25 -> 13 -> 0 and final quartic rank
+1820 on 1820 columns.
 
 SOURCE AND SCOPE
 

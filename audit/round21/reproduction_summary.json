@@ -1,0 +1,353 @@
+{
+  "audit": "round21",
+  "completed_utc": "2026-12-01T04:28:25.293030+00:00",
+  "status": "PASS",
+  "scope": "Fresh execution of all five original programs and all three independent audit programs; the full degree-eight nonlinear elimination and final quartic-rank test were rerun.",
+  "environment": {
+    "python": "3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]",
+    "implementation": "CPython",
+    "numpy": "2.3.5",
+    "scipy": "1.17.0",
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+    "machine": "x86_64",
+    "assertions_enabled": true,
+    "numpy_build": {
+      "blas": {
+        "name": "scipy-openblas",
+        "version": "0.3.30",
+        "openblas configuration": "OpenBLAS 0.3.30  USE64BITINT DYNAMIC_ARCH NO_AFFINITY Haswell MAX_THREADS=64"
+      },
+      "lapack": {
+        "name": "scipy-openblas",
+        "version": "0.3.30",
+        "openblas configuration": "OpenBLAS 0.3.30  USE64BITINT DYNAMIC_ARCH NO_AFFINITY Haswell MAX_THREADS=64"
+      }
+    },
+    "scipy_build": {
+      "blas": {
+        "name": "scipy-openblas",
+        "version": "0.3.30",
+        "openblas configuration": "OpenBLAS 0.3.30 DYNAMIC_ARCH NO_AFFINITY Haswell MAX_THREADS=64"
+      },
+      "lapack": {
+        "name": "scipy-openblas",
+        "version": "0.3.30",
+        "openblas configuration": "OpenBLAS 0.3.30 DYNAMIC_ARCH NO_AFFINITY Haswell MAX_THREADS=64"
+      }
+    },
+    "thread_environment": {
+      "degree8_n7.py": {
+        "OPENBLAS_NUM_THREADS": "3",
+        "OMP_NUM_THREADS": "3",
+        "MKL_NUM_THREADS": "3",
+        "VECLIB_MAXIMUM_THREADS": "3"
+      },
+      "other_original_programs": {
+        "OPENBLAS_NUM_THREADS": "1",
+        "OMP_NUM_THREADS": "1",
+        "MKL_NUM_THREADS": "1"
+      },
+      "audit_runner_defaults": {
+        "OPENBLAS_NUM_THREADS": "1",
+        "OMP_NUM_THREADS": "1",
+        "MKL_NUM_THREADS": "1",
+        "VECLIB_MAXIMUM_THREADS": "1"
+      },
+      "primitive_audit_override": "check_degree8_primitives.py imports degree8_n7.py, which sets all four variables to 3 before importing NumPy."
+    }
+  },
+  "execution": {
+    "python_flags": [
+      "-B"
+    ],
+    "pythonunbuffered": "1",
+    "working_directories": "Three initially empty reproduction directories, separate from the source tree; one per execution group.",
+    "cached_input_matrices_or_results": false,
+    "recorded_outputs_overwritten": false,
+    "scheduling": "Three independent groups, each sequential internally: the full degree-eight program; the other four original programs; the three audit programs. The latter two groups were started while the degree-eight program was still running. Redundant follow-on runs from the original degree-eight runner were stopped after that program completed.",
+    "groups": {
+      "degree8": [
+        "code/degree8_n7.py"
+      ],
+      "examples": [
+        "code/fiber_functors.py",
+        "code/divisibility.py",
+        "code/rank_matrices.py",
+        "code/adjoint_subcategory.py"
+      ],
+      "audits": [
+        "audit/check_twist_semantics.py",
+        "audit/check_degree8_primitives.py",
+        "audit/check_example_blocks.py"
+      ]
+    },
+    "aggregate_process_wall_seconds": 2741.306,
+    "aggregate_time_note": "This is the sum of per-script wall durations; because groups overlapped, it is not the total elapsed duration of the reproduction."
+  },
+  "comparison": {
+    "recorded_paths_relative_to": "repository root (version-20 retained outputs)",
+    "fresh_paths_relative_to": "this summary file directory",
+    "normalization": [
+      "Replace only a complete Elapsed seconds: <number> line by Elapsed seconds: <elapsed>.",
+      "Replace only parenthesized elapsed-time tokens (<integer or decimal>s) by (<elapsed>s).",
+      "No mathematical values, numerical residuals, whitespace, or output ordering are normalized."
+    ]
+  },
+  "scripts": [
+    {
+      "script": "code/degree8_n7.py",
+      "returncode": 0,
+      "wall_seconds": 2289.535,
+      "execution_group": "degree8",
+      "source_unchanged_from_version20": true,
+      "recorded_source_sha256": "81f2ac412ae09b74e594f8265f3b542e589b2dfe8ee42e3c9fa3410c05f4b473",
+      "executed_source_sha256": "81f2ac412ae09b74e594f8265f3b542e589b2dfe8ee42e3c9fa3410c05f4b473",
+      "recorded_output": "code/degree8_n7.out",
+      "fresh_output": "degree8_n7.out",
+      "recorded_output_sha256": "8da8f9dce606cd7c1457d1e4f81795bf9a09fd6800d8a7b397fafc1c75be5b66",
+      "fresh_output_sha256": "0995c7cf673752111d305226dd071beeab4d2a7f3aea2d98695aeb052b4dc681",
+      "byte_identical": false,
+      "identical_after_timing_normalization": true,
+      "differences": "elapsed-time fields only",
+      "program_reported_elapsed_seconds": 2289.02,
+      "timing_change_count": 1,
+      "timing_changes": [
+        {
+          "line": 61,
+          "field": "Elapsed seconds",
+          "recorded": "1381.78",
+          "fresh": "2289.02"
+        }
+      ]
+    },
+    {
+      "script": "code/fiber_functors.py",
+      "returncode": 0,
+      "wall_seconds": 0.41766,
+      "execution_group": "examples",
+      "source_unchanged_from_version20": true,
+      "recorded_source_sha256": "05def2c1f3a23742ae8bd0324d2ba5f4a24b9f70cf208a2d1eb249e451998cce",
+      "executed_source_sha256": "05def2c1f3a23742ae8bd0324d2ba5f4a24b9f70cf208a2d1eb249e451998cce",
+      "recorded_output": "code/fiber_functors.log",
+      "fresh_output": "fiber_functors.log",
+      "recorded_output_sha256": "a838156fb60747b0b0012b0d6da59e024ce8ad7142132ce868a87731f0281222",
+      "fresh_output_sha256": "a838156fb60747b0b0012b0d6da59e024ce8ad7142132ce868a87731f0281222",
+      "byte_identical": true,
+      "identical_after_timing_normalization": true,
+      "differences": "none",
+      "started_utc": "2026-12-01T04:16:56.017370+00:00",
+      "completed_utc": "2026-12-01T04:16:56.435460+00:00",
+      "source_unchanged_during_run": true,
+      "stderr_empty": true,
+      "captured_stdout_equals_canonical_log": true
+    },
+    {
+      "script": "code/divisibility.py",
+      "returncode": 0,
+      "wall_seconds": 0.042791,
+      "execution_group": "examples",
+      "source_unchanged_from_version20": true,
+      "recorded_source_sha256": "90dee97209170f120e38260d10c1eeb38e18206d8b34a11da6e1046542fbbfaa",
+      "executed_source_sha256": "90dee97209170f120e38260d10c1eeb38e18206d8b34a11da6e1046542fbbfaa",
+      "recorded_output": "code/divisibility.log",
+      "fresh_output": "divisibility.log",
+      "recorded_output_sha256": "7301e5ab6e474c94754b3ac47c3ebedad9f4dcc968ce07e6266063178cef5c0c",
+      "fresh_output_sha256": "7301e5ab6e474c94754b3ac47c3ebedad9f4dcc968ce07e6266063178cef5c0c",
+      "byte_identical": true,
+      "identical_after_timing_normalization": true,
+      "differences": "none",
+      "started_utc": "2026-12-01T04:16:56.436611+00:00",
+      "completed_utc": "2026-12-01T04:16:56.479581+00:00",
+      "source_unchanged_during_run": true,
+      "stderr_empty": true,
+      "captured_stdout_equals_canonical_log": true
+    },
+    {
+      "script": "code/rank_matrices.py",
+      "returncode": 0,
+      "wall_seconds": 217.179068,
+      "execution_group": "examples",
+      "source_unchanged_from_version20": true,
+      "recorded_source_sha256": "169ddf8e5364f408a85605dad719ce0b664597668b1987c5cdca23c3919f12c5",
+      "executed_source_sha256": "169ddf8e5364f408a85605dad719ce0b664597668b1987c5cdca23c3919f12c5",
+      "recorded_output": "code/rank_matrices.log",
+      "fresh_output": "rank_matrices.log",
+      "recorded_output_sha256": "cb783d08a5e0e3a4d0e2fc961aa38e71586e0f47d9bc4c9da52e7e0235ed1e96",
+      "fresh_output_sha256": "1f90528b4ebb539e6f64b60457f6844400500e01eb551e82e0e7a6bdc85facf1",
+      "byte_identical": false,
+      "identical_after_timing_normalization": true,
+      "differences": "elapsed-time fields only",
+      "started_utc": "2026-12-01T04:16:56.479939+00:00",
+      "completed_utc": "2026-12-01T04:20:33.660162+00:00",
+      "source_unchanged_during_run": true,
+      "stderr_empty": true,
+      "timing_change_count": 4,
+      "timing_changes": [
+        {
+          "line": 13,
+          "field": "parenthesized elapsed time",
+          "recorded": "(5.2s)",
+          "fresh": "(5.3s)"
+        },
+        {
+          "line": 17,
+          "field": "parenthesized elapsed time",
+          "recorded": "(5.1s)",
+          "fresh": "(8.0s)"
+        },
+        {
+          "line": 18,
+          "field": "parenthesized elapsed time",
+          "recorded": "(92.1s)",
+          "fresh": "(106.9s)"
+        },
+        {
+          "line": 22,
+          "field": "parenthesized elapsed time",
+          "recorded": "(80.2s)",
+          "fresh": "(92.8s)"
+        }
+      ],
+      "captured_stdout_equals_canonical_log": true
+    },
+    {
+      "script": "code/adjoint_subcategory.py",
+      "returncode": 0,
+      "wall_seconds": 223.353488,
+      "execution_group": "examples",
+      "source_unchanged_from_version20": true,
+      "recorded_source_sha256": "39d81b36b245eb07f2219aafdc81d505af030493b0087be5fe5ea182c94b6fad",
+      "executed_source_sha256": "39d81b36b245eb07f2219aafdc81d505af030493b0087be5fe5ea182c94b6fad",
+      "recorded_output": "code/adjoint_subcategory.log",
+      "fresh_output": "adjoint_subcategory.log",
+      "recorded_output_sha256": "8d02adc10e035cffe67f5d544e418b02613c6c483114c7a78716d35182cdfb2b",
+      "fresh_output_sha256": "16ba07b9c4194b3c25cbd3b895a4745d49d3a6a7179a154e55f99ef98228b101",
+      "byte_identical": false,
+      "identical_after_timing_normalization": true,
+      "differences": "elapsed-time fields only",
+      "started_utc": "2026-12-01T04:20:33.661836+00:00",
+      "completed_utc": "2026-12-01T04:24:17.019094+00:00",
+      "source_unchanged_during_run": true,
+      "stderr_empty": true,
+      "timing_change_count": 5,
+      "timing_changes": [
+        {
+          "line": 15,
+          "field": "parenthesized elapsed time",
+          "recorded": "(0s)",
+          "fresh": "(1s)"
+        },
+        {
+          "line": 35,
+          "field": "parenthesized elapsed time",
+          "recorded": "(0s)",
+          "fresh": "(1s)"
+        },
+        {
+          "line": 45,
+          "field": "parenthesized elapsed time",
+          "recorded": "(2s)",
+          "fresh": "(3s)"
+        },
+        {
+          "line": 49,
+          "field": "parenthesized elapsed time",
+          "recorded": "(28s)",
+          "fresh": "(38s)"
+        },
+        {
+          "line": 51,
+          "field": "parenthesized elapsed time",
+          "recorded": "(27s)",
+          "fresh": "(42s)"
+        }
+      ],
+      "captured_stdout_equals_canonical_log": true
+    },
+    {
+      "script": "audit/check_twist_semantics.py",
+      "returncode": 0,
+      "wall_seconds": 0.041,
+      "execution_group": "audits",
+      "source_unchanged_from_version20": true,
+      "recorded_source_sha256": "21fec946a4d11055601ca8f8decf3a34e30403f354bf7a73625f637852a5fa9a",
+      "executed_source_sha256": "21fec946a4d11055601ca8f8decf3a34e30403f354bf7a73625f637852a5fa9a",
+      "recorded_output": "audit/check_twist_semantics.log",
+      "fresh_output": "check_twist_semantics.log",
+      "recorded_output_sha256": "8bdb3e8a69ecefd1db28419b3d15dc0eab3fa76e54e9d1fc7329af007b66d935",
+      "fresh_output_sha256": "8bdb3e8a69ecefd1db28419b3d15dc0eab3fa76e54e9d1fc7329af007b66d935",
+      "byte_identical": true,
+      "identical_after_timing_normalization": true,
+      "differences": "none",
+      "started_utc": "2026-12-01T04:16:24.749033+00:00",
+      "completed_utc": "2026-12-01T04:16:24.790416+00:00",
+      "source_unchanged_during_run": true
+    },
+    {
+      "script": "audit/check_degree8_primitives.py",
+      "returncode": 0,
+      "wall_seconds": 10.711,
+      "execution_group": "audits",
+      "source_unchanged_from_version20": true,
+      "recorded_source_sha256": "83926c297a5117c9fee3623837bce24c5e9767639a3dea64cc7ed6943c275951",
+      "executed_source_sha256": "83926c297a5117c9fee3623837bce24c5e9767639a3dea64cc7ed6943c275951",
+      "recorded_output": "audit/check_degree8_primitives.log",
+      "fresh_output": "check_degree8_primitives.log",
+      "recorded_output_sha256": "868b92a2027bdfcc931cf3b1ab1b8b5d2d0080ba85a8f7216e9092f82d2ba7bf",
+      "fresh_output_sha256": "868b92a2027bdfcc931cf3b1ab1b8b5d2d0080ba85a8f7216e9092f82d2ba7bf",
+      "byte_identical": true,
+      "identical_after_timing_normalization": true,
+      "differences": "none",
+      "started_utc": "2026-12-01T04:16:24.791190+00:00",
+      "completed_utc": "2026-12-01T04:16:35.502939+00:00",
+      "source_unchanged_during_run": true
+    },
+    {
+      "script": "audit/check_example_blocks.py",
+      "returncode": 0,
+      "wall_seconds": 0.026,
+      "execution_group": "audits",
+      "source_unchanged_from_version20": true,
+      "recorded_source_sha256": "d90271a6ff9b1517dac47a8a8b23d1a08dd13ca132af435971a498d1bc9b135f",
+      "executed_source_sha256": "d90271a6ff9b1517dac47a8a8b23d1a08dd13ca132af435971a498d1bc9b135f",
+      "recorded_output": "audit/check_example_blocks.log",
+      "fresh_output": "check_example_blocks.log",
+      "recorded_output_sha256": "76f6c4a0d21682c6bb447b827b865370947e7fe1b73e107b7a10888773900f02",
+      "fresh_output_sha256": "76f6c4a0d21682c6bb447b827b865370947e7fe1b73e107b7a10888773900f02",
+      "byte_identical": true,
+      "identical_after_timing_normalization": true,
+      "differences": "none",
+      "started_utc": "2026-12-01T04:16:35.505001+00:00",
+      "completed_utc": "2026-12-01T04:16:35.531155+00:00",
+      "source_unchanged_during_run": true
+    }
+  ],
+  "degree8_result": {
+    "n": 7,
+    "prime": 1048433,
+    "crossing_partitions": 2710,
+    "all_partitions": 4140,
+    "normalized_even_rotation_sectors": [
+      13,
+      10,
+      12,
+      10
+    ],
+    "elimination_chain": [
+      45,
+      25,
+      13,
+      0
+    ],
+    "step2_triple_configurations_used": 80,
+    "step2_triple_configurations_available": 512,
+    "step3_triple_configurations_used": 128,
+    "step3_cubic_quotient_dimension": 67,
+    "quartic_macaulay_rank": 1820,
+    "quartic_macaulay_columns": 1820,
+    "conclusion": "The entire special-fibre homogeneous projective zero locus is empty over the algebraic closure.",
+    "theoretical_input": "The cited half-turn theorem is used by reference; its proof is not rerun.",
+    "lifting_scope": "Emptiness of the complete homogeneous projective system lifts by properness; no individual modular ideal membership is asserted to lift."
+  },
+  "qualification": "The degree-eight computation and the three audit programs use exact arithmetic within their stated scopes. The rank-matrix and adjoint-subcategory programs remain floating-point numerical checks. This automated audit does not replace pending human checking."
+}
