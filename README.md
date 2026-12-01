@@ -5,8 +5,8 @@
 [Manuscript PDF](manuscript/quantum_permutation.pdf) ·
 [LaTeX source](manuscript/quantum_permutation.tex)
 
-This repository contains manuscript revision 19, its computational sources and
-recorded outputs, and the independent checks introduced in version 18. The paper studies
+This repository contains manuscript revision 20, its computational sources and
+recorded outputs, and independent checks introduced in versions 18 and 20. The paper studies
 permutation algebras in fusion categories with a fiber functor, their relation to
 weak group-theoreticity, and consequences for finite quantum groups between
 the symmetric and quantum permutation groups.
@@ -22,9 +22,10 @@ the symmetric and quantum permutation groups.
 | [adjoint_subcategory.py](code/adjoint_subcategory.py) | [adjoint_subcategory.log](code/adjoint_subcategory.log) | Numerical checks of fusion multiplicities, point algebras, and adjoint-subcategory inclusions in the examples. |
 | [check_twist_semantics.py](audit/check_twist_semantics.py) | [check_twist_semantics.log](audit/check_twist_semantics.log) | Independent exact checks of the cocycle counterexample, the example cocycle representative, and the Aff(9) diagnostic. |
 | [check_degree8_primitives.py](audit/check_degree8_primitives.py) | [check_degree8_primitives.log](audit/check_degree8_primitives.log) | Independent targeted checks of contraction formulas, polynomial coefficients, modular linear algebra, exact accumulation bounds, and normalized linear sectors. |
+| [check_example_blocks.py](audit/check_example_blocks.py) | [check_example_blocks.log](audit/check_example_blocks.log) | Independent exact orbit, stabilizer, and double-coset enumeration proving the block-degree counts for six twist and bicrossed-product presentations. Standard-library integer and finite-set arithmetic. |
 
 The manuscript pins its computational links to
-[commit aeba631](https://github.com/sebastienpalcoux/quantum-permutation-algebras/tree/aeba631de6c61fb421b8b27617d9f9ae16615053),
+[commit 9148bf8](https://github.com/sebastienpalcoux/quantum-permutation-algebras/tree/9148bf8ad21c20b88f773caf5bbf224a2f4b7051),
 so the cited sources and recorded outputs remain fixed when the repository evolves.
 
 The [computation notes](code/README.md),
@@ -35,8 +36,8 @@ The [computation notes](code/README.md),
 
 The recorded runs used **Python 3.12.14, NumPy 2.3.5, and SciPy 1.17.0**.
 The library versions are pinned in [requirements.txt](requirements.txt).
-The subgroup, divisibility, and twist-semantics programs need only the Python
-standard library. The numerical example programs require NumPy; the degree-eight
+The subgroup, divisibility, twist-semantics, and example-block programs need
+only the Python standard library. The numerical example programs require NumPy; the degree-eight
 program and its independent primitive checks also require SciPy.
 
 From the repository root, create and activate a Python environment, then install
@@ -61,6 +62,7 @@ python -B ../code/adjoint_subcategory.py
 python -B ../code/degree8_n7.py > degree8_n7.out 2>&1
 python -B ../audit/check_twist_semantics.py > check_twist_semantics.log 2>&1
 python -B ../audit/check_degree8_primitives.py > check_degree8_primitives.log 2>&1
+python -B ../audit/check_example_blocks.py > check_example_blocks.log 2>&1
 cd ..
 ```
 
@@ -82,10 +84,12 @@ The bibliography is included in the LaTeX source.
 ## Recorded verification and limits
 
 All five programs in `code/` were run in full for version 17 on 1 December 2026.
-Their source files and complete outputs were retained unchanged in versions 18 and 19.
-Version 18 adds the two independent audit scripts and their successful fresh
-logs; version 19 adds repository links without changing those computations.
-Neither revision claims a second full nonlinear elimination run.
+Their source files and complete outputs are retained unchanged in versions 18--20.
+Version 18 added two independent audit scripts; version 19 added repository links.
+Version 20 reran the subgroup and divisibility programs and both original audits,
+reproducing their recorded outputs byte-for-byte. It also added and ran the exact
+example-block checker. The full nonlinear elimination has not been rerun in these
+revisions.
 
 The complete degree-eight run verifies normalized half-turn sectors of
 dimensions `(13, 10, 12, 10)`, the elimination chain `45 -> 25 -> 13 -> 0`,
@@ -113,7 +117,10 @@ eight-point degree-eight entry conditional.
 The rank-matrix and adjoint-subcategory programs use floating-point tolerances
 and provide numerical evidence for the examples. In particular, numerical
 linear-span closure does not certify nonnegative integral fusion coefficients.
-Neither numerical program is an exact proof certificate.
+Neither numerical program is an exact proof certificate. The separate version-20
+example-block checker verifies the six specified block-degree decompositions
+exactly from orbit-stabilizer and double-coset data; it does not verify every
+rank matrix or all fusion coefficients.
 
 The targeted audit does not rerun the full degree-eight nonlinear elimination
 or its final quartic rank. Its sampled contraction checks do not cover every
