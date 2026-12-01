@@ -5,8 +5,9 @@
 [Manuscript PDF](manuscript/quantum_permutation.pdf) ·
 [LaTeX source](manuscript/quantum_permutation.tex)
 
-This repository contains manuscript revision 20, its computational sources and
-recorded outputs, and independent checks introduced in versions 18 and 20. The paper studies
+This repository contains manuscript revision 21, its computational sources and
+recorded outputs, independent checks introduced in versions 18 and 20, and a
+fresh full reproduction in version 21. The paper studies
 permutation algebras in fusion categories with a fiber functor, their relation to
 weak group-theoreticity, and consequences for finite quantum groups between
 the symmetric and quantum permutation groups.
@@ -25,8 +26,12 @@ the symmetric and quantum permutation groups.
 | [check_example_blocks.py](audit/check_example_blocks.py) | [check_example_blocks.log](audit/check_example_blocks.log) | Independent exact orbit, stabilizer, and double-coset enumeration proving the block-degree counts for six twist and bicrossed-product presentations. Standard-library integer and finite-set arithmetic. |
 
 The manuscript pins its computational links to
-[commit 9148bf8](https://github.com/sebastienpalcoux/quantum-permutation-algebras/tree/9148bf8ad21c20b88f773caf5bbf224a2f4b7051),
+[commit 34dbcb9](https://github.com/sebastienpalcoux/quantum-permutation-algebras/tree/34dbcb90613c857a683d129956b36c33a8a88eab),
 so the cited sources and recorded outputs remain fixed when the repository evolves.
+
+Fresh complete output from all eight programs is in [audit/round21/](audit/round21/);
+[reproduction_summary.json](audit/round21/reproduction_summary.json) records
+runtimes, source/output hashes, and comparisons with the original logs.
 
 The [computation notes](code/README.md),
 [degree-eight specification](code/README_degree8.txt), and
@@ -83,15 +88,16 @@ The bibliography is included in the LaTeX source.
 
 ## Recorded verification and limits
 
-All five programs in `code/` were run in full for version 17 on 1 December 2026.
-Their source files and complete outputs are retained unchanged in versions 18--20.
-Version 18 added two independent audit scripts; version 19 added repository links.
-Version 20 reran the subgroup and divisibility programs and both original audits,
-reproducing their recorded outputs byte-for-byte. It also added and ran the exact
-example-block checker. The full nonlinear elimination has not been rerun in these
-revisions.
+All five programs in `code/` and all three supplementary audit scripts were
+run in full for version 21 on 1 December 2026. The original sources and
+reference logs are retained unchanged; fresh complete logs are in
+[audit/round21/](audit/round21/). The subgroup, divisibility and three audit
+outputs match the retained results exactly. The two numerical example logs
+agree after removal of printed elapsed times; no numerical values were
+normalized. The comparison record gives the exact scope of each comparison
+and SHA-256 hashes of the sources and outputs.
 
-The complete degree-eight run verifies normalized half-turn sectors of
+The original and fresh full degree-eight runs both verify normalized half-turn sectors of
 dimensions `(13, 10, 12, 10)`, the elimination chain `45 -> 25 -> 13 -> 0`,
 a final cubic gap of 67, and quartic rank 1,820 on 1,820 columns. Although
 NumPy floating-point arrays are used for some accumulations, the stated integer
@@ -122,8 +128,8 @@ example-block checker verifies the six specified block-degree decompositions
 exactly from orbit-stabilizer and double-coset data; it does not verify every
 rank matrix or all fusion coefficients.
 
-The targeted audit does not rerun the full degree-eight nonlinear elimination
-or its final quartic rank. Its sampled contraction checks do not cover every
+The independent primitive checker supplements the separate full degree-eight
+rerun. Its sampled contraction checks do not cover every
 diagram in the full calculation. The cited exact half-turn theorem and
 agreement through degree seven remain theoretical inputs, not results proved
 by these scripts. Complete human verification of the manuscript is pending,

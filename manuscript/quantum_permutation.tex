@@ -5,7 +5,7 @@
 \usepackage[a4paper,textwidth=158mm,textheight=246mm,centering,headsep=13pt]{geometry}
 \usepackage{xcolor}
 \usepackage[colorlinks=true,allcolors=blue,linktoc=all,bookmarksnumbered=true]{hyperref}
-\newcommand{\ghfile}[2]{\href{https://github.com/sebastienpalcoux/quantum-permutation-algebras/blob/9148bf8ad21c20b88f773caf5bbf224a2f4b7051/#1}{#2}}
+\newcommand{\ghfile}[2]{\href{https://github.com/sebastienpalcoux/quantum-permutation-algebras/blob/34dbcb90613c857a683d129956b36c33a8a88eab/#1}{#2}}
 \hypersetup{pdftitle={Permutation algebras in fusion categories and weak group-theoreticity},pdfauthor={Sébastien Palcoux},pdfsubject={Permutation algebras and orbit indices}}
 \newtheorem{theorem}{Theorem}[section]
 \newtheorem{proposition}[theorem]{Proposition}
@@ -107,13 +107,14 @@ A finite quantum group $S_n\subsetneq K\subsetneq S_n^+$ would give a restrictio
 The code, subgroup-enumeration results, computation logs and
 \ghfile{audit/README.txt}{independent verification scripts} are available on
 \href{https://github.com/sebastienpalcoux/quantum-permutation-algebras}{GitHub},
-together with \ghfile{code/README.md}{reproduction instructions}.
+together with \ghfile{code/README.md}{reproduction instructions} and a
+\ghfile{audit/round21/reproduction_summary.json}{fresh reproduction record}.
 The computational links refer to a fixed revision of the repository.
 
 \section{The permutation algebra}\label{sec:permutation}
 All categories are over $\CC$, and $\Vec$ denotes finite-dimensional vector spaces. A fiber functor is a faithful exact $\CC$-linear strong tensor functor to $\Vec$. The ordinary dimensions of fibers give a positive dimension function, hence agree with Frobenius--Perron dimensions. We write $d_X=\FPdim(X)$ and $D=\sum_{X\in\Irr(\C)}d_X^2$. Fix an identification $F(A)=\CC^S$ as unital algebras. We impose commutativity on this fiber; no braiding on $\C$ is part of the data.
 
-Reconstruct the finite-dimensional Hopf algebra $H$ so that $\C=\mathrm{Comod}(H)$ with its ordinary fiber functor \cite[Theorem~5.3.12]{EGNO}. It is cosemisimple, hence also semisimple with $S_H^2=\id$ in characteristic zero \cite{LR}; we denote its antipode by $S_H$. Write $e_j$ for the primitive idempotents of the fiber algebra. Bichon's algebraic universality theorem \cite[Theorem~3.8]{Bichon} gives
+Reconstruct the finite-dimensional Hopf algebra $H$ so that $\C=\mathrm{Comod}(H)$ with its ordinary fiber functor \cite[Theorem~5.3.12]{EGNO}. It is cosemisimple, hence semisimple in characteristic zero \cite[Theorem~3.3]{LR2}, and $S_H^2=\id$ \cite{LR}; we denote its antipode by $S_H$. Write $e_j$ for the primitive idempotents of the fiber algebra. Bichon's algebraic universality theorem \cite[Theorem~3.8]{Bichon} gives
 \begin{equation}\label{eq:magic}
  \alpha(e_j)=\sum_i e_i\otimes u_{ij},\qquad
  \Delta(u_{ij})=\sum_k u_{ik}\otimes u_{kj},\qquad
@@ -286,7 +287,7 @@ $S_5^\sigma$ & & 5 & 120 & 5 & 24 & $1^8\,2^8\,4^5$ & 8 & --\\
 \end{tabular}
 \end{center}
 
-Here $D_{2k}$ is the dihedral group of order $2k$, the degrees are written with their multiplicities, and the last column gives the statement of Sections~\ref{sec:three}, \ref{sec:indexfour} and~\ref{sec:five} which applies to an orbit of smallest index, a dash meaning that none applies. Several of the cases distinguished in their proofs occur. For $\widehat{S_3}$ on $2+2$ points the group $G$ acts freely on each orbit and $\E=\Rep(S_3)$, as in the last case of Corollary~\ref{cor:gt3}. For $\widehat{A_4}$ on $3+3$ points, $\E=\Rep(A_4)$ is the category of dimension $12$ in Theorem~\ref{thm:fourthree}. On the four-point orbit of $\widehat{A_4}$, and on the three-point orbit of $\widehat{S_3}$, all the stabilizers coincide with $G$, which is the last case in the proof of Lemma~\ref{lem:prime}, while for the Kac--Paljutkin quantum group there are two distinct stabilizers of order two. The duals of $D_{10}$ and of $C_5\rtimes C_4$ have orbit index five, and illustrate the last two cases of Theorem~\ref{thm:five}. The four-point examples fall under Proposition~\ref{prop:degree-four-gt}, and the connected five-point examples appear in Theorem~\ref{thm:five-list}. For $S_4^\tau$ and for the two bicrossed products in degree five, every block of degree $n$ has rank matrix $J_n$, while $S_5^\sigma$ has rank matrices with entries up to four. In all the rows $\C$ is group-theoretical: it is pointed for the group duals, equivalent to the representation category of a group for the twists, and given by an abelian extension otherwise. This raises the following question.
+Here $D_{2k}$ is the dihedral group of order $2k$ (denoted $D_k$ in the example programs). The degrees are written with their multiplicities, and the last column gives the statement of Sections~\ref{sec:three}, \ref{sec:indexfour} and~\ref{sec:five} which applies to an orbit of smallest index, a dash meaning that none applies. Several of the cases distinguished in their proofs occur. For $\widehat{S_3}$ on $2+2$ points the group $G$ acts freely on each orbit and $\E=\Rep(S_3)$, as in the last case of Corollary~\ref{cor:gt3}. For $\widehat{A_4}$ on $3+3$ points, $\E=\Rep(A_4)$ is the category of dimension $12$ in Theorem~\ref{thm:fourthree}. On the four-point orbit of $\widehat{A_4}$, and on the three-point orbit of $\widehat{S_3}$, all the stabilizers coincide with $G$, which is the last case in the proof of Lemma~\ref{lem:prime}, while for the Kac--Paljutkin quantum group there are two distinct stabilizers of order two. The duals of $D_{10}$ and of $C_5\rtimes C_4$ have orbit index five, and illustrate the last two cases of Theorem~\ref{thm:five}. The four-point examples fall under Proposition~\ref{prop:degree-four-gt}, and the connected five-point examples appear in Theorem~\ref{thm:five-list}. For $S_4^\tau$ and for the two bicrossed products in degree five, every block of degree $n$ has rank matrix $J_n$, while $S_5^\sigma$ has rank matrices with entries up to four. In all the rows $\C$ is group-theoretical: it is pointed for the group duals, equivalent to the representation category of a group for the twists, and given by an abelian extension otherwise.
 
 \begin{proposition}[A single point stabilizer]\label{prop:one-end}
 Suppose that $G=\Inv(\E)$ acts transitively on an orbit $O$, and fix $i\in O$. If $S_i$ is the set of simple constituents of $B_i=[x_i,x_i]$, then
@@ -1569,8 +1570,9 @@ Let $J$ be their homogeneous ideal and
 
 The accompanying script \ghfile{code/degree8_n7.py}{\texttt{degree8\_n7.py}}, adapted from the
 published \texttt{tyson.py} of \cite{Hex}, checks emptiness of the special fibre
-using exact arithmetic modulo $p$. The \ghfile{code/degree8_n7.out}{complete computation log}
-and \ghfile{code/README_degree8.txt}{provenance and reproduction notes}
+using exact arithmetic modulo $p$. The \ghfile{code/degree8_n7.out}{original computation log},
+a \ghfile{audit/round21/degree8_n7.out}{fresh full run}, and
+\ghfile{code/README_degree8.txt}{provenance and reproduction notes}
 accompany the script. Since $p\equiv1\pmod8$, the rotation splits over
 $\mathbb F_p$. The normalized linear solution space has dimensions
 $(13,10,12,10)$ in sectors $0,2,4,6$, respectively. Fourier projection
@@ -1764,6 +1766,7 @@ It remains to show that the permutation algebra forces a nilpotent Morita partne
 \bibitem{Izumi} M. Izumi, Group-subgroup subfactors revisited, \emph{Quantum Topol.} \textbf{15} (2024), 721--778.
 \bibitem{Five} M. Izumi, S. Morrison, D. Penneys, E. Peters and N. Snyder, Subfactors of index exactly 5, \emph{Bull. Lond. Math. Soc.} \textbf{47} (2015), 257--269.
 \bibitem{LR} R. G. Larson and D. E. Radford, Semisimple cosemisimple Hopf algebras, \emph{Amer. J. Math.} \textbf{110} (1988), 187--195.
+\bibitem{LR2} R. G. Larson and D. E. Radford, Finite-dimensional cosemisimple Hopf algebras in characteristic $0$ are semisimple, \emph{J. Algebra} \textbf{117} (1988), 267--289.
 \bibitem{LPR} Z. Liu, S. Palcoux and Y. Ren, Interpolated family of non-group-like simple integral fusion rings of Lie type, \emph{Int. J. Math.} \textbf{34} (2023), article~2350030.
 \bibitem{Masuoka2p} A. Masuoka, Semisimple Hopf algebras of dimension $2p$, \emph{Comm. Algebra} \textbf{23} (1995), 1931--1940.
 \bibitem{MM} E. Meir and E. Musicantov, Module categories over graded fusion categories, \emph{J. Pure Appl. Algebra} \textbf{216} (2012), 2449--2466.
