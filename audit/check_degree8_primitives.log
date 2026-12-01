@@ -1,0 +1,10 @@
+Independent leg-union contraction/closed-loop checks: 1552 PASS
+Independent full polynomial quadratic checks: 3 PASS
+Independent first triple contraction, retaining ALL partitions: PASS
+Independent full polynomial second triple contraction checks: 2 PASS
+Exact float64 accumulation at maximum audited lengths: PASS
+Independent integer Gaussian comparisons of batched rank/membership: 30 PASS
+All-leg deletion/merge and rotation-eigenvector checks: PASS
+Unnormalized linear-kernel sector dimensions: [14, 5, 10, 5, 12, 5, 10, 5]
+Normalized linear-kernel sector dimensions: [13, 5, 10, 5, 12, 5, 10, 5]
+Half-turn even sectors: [13, 10, 12, 10] ; total: 45 PASS

@@ -1,0 +1,26 @@
+Rank matrices of finite quantum permutation groups
+
+Group duals, with their Fourier families
+dual S3 (Z2,Z2)        n=4  D=6  orbits=[2, 2]  q=[3, 3]  degrees=1^2 2^1  |K_class|=2 with orbits [2, 2]  commutative=False  blocks with R=J: 0  max entry 1  (0.0s) 
+dual S3 (Z3,Z2)        n=5  D=6  orbits=[3, 2]  q=[2, 3]  degrees=1^2 2^1  |K_class|=2 with orbits [2, 1, 1, 1]  commutative=False  blocks with R=J: 0  max entry 1  (0.0s) 
+dual D4 (Z2,Z2)        n=4  D=8  orbits=[2, 2]  q=[4, 4]  degrees=1^4 2^1  |K_class|=4 with orbits [2, 2]  commutative=False  blocks with R=J: 0  max entry 1  (0.0s) 
+dual Q8 (Z4,Z4)        n=8  D=8  orbits=[4, 4]  q=[2, 2]  degrees=1^4 2^1  |K_class|=4 with orbits [2, 2, 2, 2]  commutative=False  blocks with R=J: 0  max entry 1  (0.0s) 
+dual D5 (Z2,Z2)        n=4  D=10  orbits=[2, 2]  q=[5, 5]  degrees=1^2 2^2  |K_class|=2 with orbits [2, 2]  commutative=False  blocks with R=J: 0  max entry 1  (0.0s) 
+dual F20 (Z4,Z4)       n=8  D=20  orbits=[4, 4]  q=[5, 5]  degrees=1^4 4^1  |K_class|=4 with orbits [4, 4]  commutative=False  blocks with R=J: 0  max entry 1  (0.2s) 
+dual Dic5 (Z4,Z4)      n=8  D=20  orbits=[4, 4]  q=[5, 5]  degrees=1^4 2^4  |K_class|=4 with orbits [4, 4]  commutative=False  blocks with R=J: 0  max entry 1  (0.2s) 
+dual A4 (Z3,Z3)        n=6  D=12  orbits=[3, 3]  q=[4, 4]  degrees=1^3 3^1  |K_class|=3 with orbits [3, 3]  commutative=False  blocks with R=J: 0  max entry 1  (0.0s) 
+dual A4 (Z3,Klein)     n=7  D=12  orbits=[3, 4]  q=[4, 3]  degrees=1^3 3^1  |K_class|=3 with orbits [3, 1, 1, 1, 1]  commutative=False  blocks with R=J: 0  max entry 1  (0.0s) 
+dual A5 (Z3,Z3)        n=6  D=60  orbits=[3, 3]  q=[20, 20]  degrees=1^1 3^2 4^1 5^1  |K_class|=1 with orbits [1, 1, 1, 1, 1, 1]  commutative=False  blocks with R=J: 0  max entry 2  (5.2s) 
+
+Bicrossed products C(F) # C*(Z_n), duals of E_n, acting on the n points of the dual of Z_n
+dual E4  (S4=S3.Z4)    n=4  D=24  orbits=[4]  q=[6]  degrees=1^8 4^1  |K_class|=8 with orbits [4]  commutative=False  blocks with R=J: 1  max entry 1  (0.1s) bialgebra and corepresentation checked
+dual E5' (A5=A4.Z5)    n=5  D=60  orbits=[5]  q=[12]  degrees=1^10 5^2  |K_class|=10 with orbits [5]  commutative=False  blocks with R=J: 2  max entry 1  (5.1s) bialgebra and corepresentation checked
+dual E5  (S5=S4.Z5)    n=5  D=120  orbits=[5]  q=[24]  degrees=1^20 5^4  |K_class|=20 with orbits [5]  commutative=False  blocks with R=J: 4  max entry 1  (92.1s) bialgebra and corepresentation checked
+
+Twists of S_n along the Klein group <(12),(34)>
+twist of S4            n=4  D=24  orbits=[4]  q=[6]  degrees=1^8 4^1  |K_class|=8 with orbits [4]  commutative=False  blocks with R=J: 1  max entry 1  (0.1s) 
+twist of S5            n=5  D=120  orbits=[5]  q=[24]  degrees=1^8 2^8 4^5  |K_class|=8 with orbits [4, 1]  commutative=False  blocks with R=J: 0  max entry 4  (80.2s) 
+twist of A5            D=60  degrees=1^12 4^3  (algebra structure only)
+S4, normal Klein       D=24  commutative=True
+
+all checks passed
