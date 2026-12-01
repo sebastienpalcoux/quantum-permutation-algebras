@@ -1,19 +1,22 @@
-INDEPENDENT CHECKS ACCOMPANYING VERSION 18
+INDEPENDENT CHECKS ACCOMPANYING VERSION 20
 
-Run from the extracted quantum_permutation-18 directory:
+Run from the extracted manuscript directory or the repository root:
 
   python3 -B audit/check_twist_semantics.py
   python3 -B audit/check_degree8_primitives.py
+  python3 -B audit/check_example_blocks.py
 
 The input paths are resolved relative to each script, so the commands also
 work from another directory when given the appropriate script paths.
-Neither script modifies the manuscript or any program in ../code.
-The matching .log files contain the combined stdout and stderr of fresh
-version-18 runs. Both runs completed successfully.
+None of these scripts modifies the manuscript or any program in ../code.
+The first two scripts were introduced in version 18 and rerun successfully
+for version 20; their fresh output agrees byte-for-byte with the retained
+logs. The third script and its complete log are new in version 20.
 
 REQUIREMENTS
 
-check_twist_semantics.py uses only the Python standard library.
+check_twist_semantics.py and check_example_blocks.py use only the Python
+standard library.
 check_degree8_primitives.py requires Python 3, NumPy and SciPy because it
 imports functions from ../code/degree8_n7.py. The recorded runs used
 Python 3.12.14, NumPy 2.3.5 and SciPy 1.17.0.
@@ -49,3 +52,18 @@ prove or rerun the cited half-turn theorem. The even-sector restriction
 still uses that theorem. The complete original elimination and its retained
 output remain in ../code/degree8_n7.py and ../code/degree8_n7.out.
 The sampled contraction checks do not exhaust every diagram used there.
+
+EXACT EXAMPLE BLOCK DEGREES (VERSION 20)
+
+check_example_blocks.py independently verifies all six block decompositions
+for the three twists and three bicrossed-product presentations in Section 2.
+It imports no reproduction program and uses no floating-point arithmetic.
+For the Klein twists it enumerates every double coset and checks the
+transported alternating cocycle forms on every intersection. These forms
+agree, so the relevant projective representations are one-dimensional.
+For the bicrossed products it verifies each exact factorization and cyclic
+action, enumerates every orbit and stabilizer, and checks the normalizer
+identity for the one-dimensional blocks. It also checks all dimension sums.
+The complete representatives and counts are in check_example_blocks.log.
+This verifies the block degrees, not all fusion coefficients or all of the
+rank matrices. The original numerical checks retain their stated scope.

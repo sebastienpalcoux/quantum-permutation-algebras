@@ -1,0 +1,51 @@
+S4 twist along <(12),(34)>
+  representative 1234 double_coset_size 4 intersection_order 4 block_degree 1 multiplicity 4
+  representative 1324 double_coset_size 16 intersection_order 1 block_degree 4 multiplicity 1
+  representative 3412 double_coset_size 4 intersection_order 4 block_degree 1 multiplicity 4
+  block degrees: 1^8 4^1
+  double cosets by intersection order: {1: 1, 4: 2}
+S5 twist along <(12),(34)>
+  representative 12345 double_coset_size 4 intersection_order 4 block_degree 1 multiplicity 4
+  representative 12354 double_coset_size 8 intersection_order 2 block_degree 2 multiplicity 2
+  representative 13245 double_coset_size 16 intersection_order 1 block_degree 4 multiplicity 1
+  representative 13254 double_coset_size 16 intersection_order 1 block_degree 4 multiplicity 1
+  representative 13452 double_coset_size 16 intersection_order 1 block_degree 4 multiplicity 1
+  representative 15234 double_coset_size 16 intersection_order 1 block_degree 4 multiplicity 1
+  representative 15342 double_coset_size 8 intersection_order 2 block_degree 2 multiplicity 2
+  representative 34125 double_coset_size 4 intersection_order 4 block_degree 1 multiplicity 4
+  representative 34152 double_coset_size 8 intersection_order 2 block_degree 2 multiplicity 2
+  representative 35124 double_coset_size 8 intersection_order 2 block_degree 2 multiplicity 2
+  representative 35142 double_coset_size 16 intersection_order 1 block_degree 4 multiplicity 1
+  block degrees: 1^8 2^8 4^5
+  double cosets by intersection order: {1: 5, 2: 4, 4: 2}
+A5 twist along its Klein subgroup
+  representative 12345 double_coset_size 4 intersection_order 4 block_degree 1 multiplicity 4
+  representative 12453 double_coset_size 16 intersection_order 1 block_degree 4 multiplicity 1
+  representative 13254 double_coset_size 16 intersection_order 1 block_degree 4 multiplicity 1
+  representative 13425 double_coset_size 4 intersection_order 4 block_degree 1 multiplicity 4
+  representative 14235 double_coset_size 4 intersection_order 4 block_degree 1 multiplicity 4
+  representative 14352 double_coset_size 16 intersection_order 1 block_degree 4 multiplicity 1
+  block degrees: 1^12 4^3
+  double cosets by intersection order: {1: 3, 4: 3}
+K(S4,S3,C4)
+  representative 1234 orbit_size 1 stabilizer_order 4
+  representative 1324 orbit_size 4 stabilizer_order 1
+  representative 3214 orbit_size 1 stabilizer_order 4
+  block degrees: 1^8 4^1 ; normalizer order: 8
+K(A5,A4,C5)
+  representative 12345 orbit_size 1 stabilizer_order 5
+  representative 13425 orbit_size 5 stabilizer_order 1
+  representative 21435 orbit_size 5 stabilizer_order 1
+  representative 43215 orbit_size 1 stabilizer_order 5
+  block degrees: 1^10 5^2 ; normalizer order: 10
+K(S5,S4,C5)
+  representative 12345 orbit_size 1 stabilizer_order 5
+  representative 12435 orbit_size 5 stabilizer_order 1
+  representative 13425 orbit_size 5 stabilizer_order 1
+  representative 14325 orbit_size 5 stabilizer_order 1
+  representative 21435 orbit_size 5 stabilizer_order 1
+  representative 24135 orbit_size 1 stabilizer_order 5
+  representative 31425 orbit_size 1 stabilizer_order 5
+  representative 43215 orbit_size 1 stabilizer_order 5
+  block degrees: 1^20 5^4 ; normalizer order: 20
+All six exact block decompositions agree with the manuscript.

@@ -1,8 +1,12 @@
 # Computations for Permutation algebras in fusion categories and weak group-theoreticity
 
 These five programs and their complete logs are unchanged from version 17,
-when all five were run in full (1 December 2026). Version 18 adds independent
-targeted checks in ../audit/; it does not claim a new full elimination run.
+when all five were run in full (1 December 2026). Version 18 added independent
+targeted checks in ../audit/. Version 20 reran the subgroup and divisibility
+programs, reproducing their retained logs exactly, and reran both original
+audits with identical output. It adds an independent exact block-degree
+checker for the twist and bicrossed-product examples. Versions 18--20 do
+not claim a new full nonlinear elimination run.
 Run the reproduction programs sequentially with Python 3. The numerical
 programs require NumPy; the degree-eight calculation also requires SciPy.
 
