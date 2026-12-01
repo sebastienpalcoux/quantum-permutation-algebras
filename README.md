@@ -23,6 +23,10 @@ the symmetric and quantum permutation groups.
 | [check_twist_semantics.py](audit/check_twist_semantics.py) | [check_twist_semantics.log](audit/check_twist_semantics.log) | Independent exact checks of the cocycle counterexample, the example cocycle representative, and the Aff(9) diagnostic. |
 | [check_degree8_primitives.py](audit/check_degree8_primitives.py) | [check_degree8_primitives.log](audit/check_degree8_primitives.log) | Independent targeted checks of contraction formulas, polynomial coefficients, modular linear algebra, exact accumulation bounds, and normalized linear sectors. |
 
+The manuscript pins its computational links to
+[commit aeba631](https://github.com/sebastienpalcoux/quantum-permutation-algebras/tree/aeba631de6c61fb421b8b27617d9f9ae16615053),
+so the cited sources and recorded outputs remain fixed when the repository evolves.
+
 The [computation notes](code/README.md),
 [degree-eight specification](code/README_degree8.txt), and
 [audit scope](audit/README.txt) give further details.
